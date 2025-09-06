@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @RajRastogi91
-- 👀 I’m interested in web Development
-- 🌱 I’m currently learning Javascript and it's Framework
-- 💞️ I’m looking to collaborate on Web Development Projects
+- 👀 I’m interested in web/mobile app development
+- 🌱 I’m currently learning Blockchain development EVM.
+- 💞️ I’m looking to collaborate on Web/Mobile app Development Projects.
 - 📫 How to reach me https://www.linkedin.com/in/raj-rastogi-b15a10211
 
 <!---
